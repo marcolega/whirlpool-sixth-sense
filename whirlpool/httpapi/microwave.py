@@ -276,7 +276,7 @@ class Microwave(BaseMicrowave, Appliance):
         target_temp: int | None = None,
         preheat: bool | None = None,
         delay_seconds: int = 0,
-    ) -> bool:
+    ) -> CommandResult:
         """Start one of the manual programs, as the official app does.
 
         target_temp is in degrees Celsius. duration_seconds 0 means no cook
